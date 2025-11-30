@@ -1,0 +1,44 @@
+name: frontend
+description: "Declarative Bank Application - Flutter Frontend"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Networking
+  dio: ^5.4.0
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Utilities
+  intl: ^0.19.0
+
+  # QR Code Scanner
+  mobile_scanner: ^5.2.3
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
